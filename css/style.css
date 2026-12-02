@@ -197,6 +197,12 @@ p { margin: 0 0 1.2em; }
 .hero h1 .marker {
   background: linear-gradient(transparent 62%, var(--lemon) 62%);
 }
+.hero-sub {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #b5761c;
+  margin: -4px 0 16px;
+}
 .hero-lead { color: var(--text-sub); margin-bottom: 28px; }
 .hero-visual img { width: 100%; max-width: 420px; margin: 0 auto; }
 
@@ -405,6 +411,20 @@ p { margin: 0 0 1.2em; }
 .plan ul { padding-left: 1.3em; margin: 0 0 24px; flex: 1; }
 .plan li { margin-bottom: 6px; }
 .plan .btn { align-self: center; }
+
+/* 3か月コースに含まれるもの */
+.includes { max-width: 760px; margin-left: auto; margin-right: auto; }
+.includes h3 { text-align: center; font-size: 1.15rem; margin-bottom: 16px; }
+.includes ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.includes li { position: relative; padding-left: 1.8em; }
+.includes li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--leaf);
+  font-weight: 700;
+}
 
 .steps { list-style: none; padding: 0; margin: 0; counter-reset: step; display: grid; gap: 16px; }
 .steps li {
